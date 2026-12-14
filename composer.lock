@@ -8,16 +8,16 @@
     "packages": [
         {
             "name": "blendhtml/assets",
-            "version": "v0.7.0",
+            "version": "v0.7.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/blendhtml/assets.git",
-                "reference": "bbc47579d16b60b586fb4e2cc77b7fb2d6af993d"
+                "reference": "9b911ba07b631fa3500d7a0cf9136c92a87b81b3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/blendhtml/assets/zipball/bbc47579d16b60b586fb4e2cc77b7fb2d6af993d",
-                "reference": "bbc47579d16b60b586fb4e2cc77b7fb2d6af993d",
+                "url": "https://api.github.com/repos/blendhtml/assets/zipball/9b911ba07b631fa3500d7a0cf9136c92a87b81b3",
+                "reference": "9b911ba07b631fa3500d7a0cf9136c92a87b81b3",
                 "shasum": ""
             },
             "type": "library",
@@ -40,9 +40,9 @@
             ],
             "support": {
                 "issues": "https://github.com/blendhtml/assets/issues",
-                "source": "https://github.com/blendhtml/assets/tree/v0.7.0"
+                "source": "https://github.com/blendhtml/assets/tree/v0.7.1"
             },
-            "time": "2026-10-18T20:21:19+00:00"
+            "time": "2026-12-14T10:56:28+00:00"
         },
         {
             "name": "blendhtml/components",
@@ -2297,16 +2297,16 @@
         },
         {
             "name": "twig/twig",
-            "version": "v3.30.0",
+            "version": "v3.31.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/twigphp/Twig.git",
-                "reference": "8c737079b726af72ff8ef3c595be9f6a810ea1ef"
+                "reference": "6f6ec372231b53d1d564567a78beb8844cafa132"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/twigphp/Twig/zipball/8c737079b726af72ff8ef3c595be9f6a810ea1ef",
-                "reference": "8c737079b726af72ff8ef3c595be9f6a810ea1ef",
+                "url": "https://api.github.com/repos/twigphp/Twig/zipball/6f6ec372231b53d1d564567a78beb8844cafa132",
+                "reference": "6f6ec372231b53d1d564567a78beb8844cafa132",
                 "shasum": ""
             },
             "require": {
@@ -2361,7 +2361,7 @@
             ],
             "support": {
                 "issues": "https://github.com/twigphp/Twig/issues",
-                "source": "https://github.com/twigphp/Twig/tree/v3.30.0"
+                "source": "https://github.com/twigphp/Twig/tree/v3.31.1"
             },
             "funding": [
                 {
@@ -2373,7 +2373,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-09-25T13:20:01+00:00"
+            "time": "2026-11-24T12:48:40+00:00"
         }
     ],
     "packages-dev": [],
